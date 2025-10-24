@@ -10,6 +10,7 @@ from datetime import datetime
 from pathlib import Path
 import wandb
 
+
 # wandb configuration constants 
 WANDB_PROJECT = "cca-experiments-1"  # wandb project name
 WANDB_ENTITY = "emilydogbatse2020"  
@@ -50,3 +51,10 @@ def run_single_experiment(seed, training_seed, run_number):
     ]
     
     
+=
+# wand 
+WANDB_PROJECT = "cca-experiments-1"  # project name
+WANDB_ENTITY = "emilydogbatse2020"
+EXPERIMENT_TAG = "cca_3nonlinear_exp"  #
+
+
