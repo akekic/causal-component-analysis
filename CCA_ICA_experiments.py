@@ -97,6 +97,7 @@ def run_single_experiment(seed, training_seed, run_number):
             "status": "failed",
             "error": str(e),
             "timestamp": datetime.now().isoformat()
+        }
         
 
 def main():
