@@ -1,0 +1,21 @@
+{
+  "experiment": "cauca_3_nonlinearities_2_latent_vars",
+  "dgp": "graph-2-1",
+  "n_nonlinearities": 3,
+  "n_latent_vars": 2,
+  "max_epochs": 150,
+  "total_runs": 1,
+  "start_time": "2025-10-24T13:13:51.812040",
+  "end_time": "2025-10-24T13:13:51.951792",
+  "duration_seconds": 0.139752,
+  "results": [
+    {
+      "run_number": 1,
+      "seed": 0,
+      "training_seed": 0,
+      "status": "failed",
+      "error": "Command '['python', '-m', 'experiments.cauca.main', '--seed', '0', '--training-seed', '0', '--model', 'nonlinear', '--batch-size', '4096', '--lr', '5e-4', '--max-epochs', '150', '--k-flows', '12', '--dgp', 'graph-2-1', '--n-nonlinearities', '3', '--lr-scheduler', 'cosine', '--lr-min', '1e-7', '--wandb', '--wandb-project', 'cca-experiments-1']' returned non-zero exit status 1.",
+      "timestamp": "2025-10-24T13:13:51.951773"
+    }
+  ]
+}
