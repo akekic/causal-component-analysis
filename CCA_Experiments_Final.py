@@ -48,6 +48,9 @@ def run_single_experiment(seed, training_seed, n_nonlin, run_number, total_runs)
         "--n-nonlinearities", str(n_nonlin),
         "--lr-scheduler", "cosine",
         "--lr-min", "1e-7",
+        "--accelerator", "cpu",
+        "--devices", "1",
+        "--strategy", "auto",
         "--wandb"
     ]
     
