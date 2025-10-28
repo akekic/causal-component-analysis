@@ -1,0 +1,136 @@
+{
+  "experiment": "cauca_varying_nonlinearities",
+  "figure": "Figure 4(c)",
+  "dgp": "graph-4-random-1",
+  "n_latent_vars": 4,
+  "nonlinearities_tested": [
+    2,
+    3,
+    5
+  ],
+  "max_epochs": 100,
+  "data_seed": 0,
+  "training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "total_runs": 9,
+  "successful_runs": 0,
+  "failed_runs": 9,
+  "start_time": "2025-10-28T09:34:58.997518",
+  "end_time": "2025-10-28T09:35:00.061691",
+  "duration_seconds": 1.064173698425293,
+  "duration_formatted": "0:00:01",
+  "average_time_per_run": "N/A",
+  "results": [
+    {
+      "run_number": 1,
+      "seed": 0,
+      "training_seed": 0,
+      "n_nonlinearities": 2,
+      "status": "failed",
+      "error": "Command '['python', '-m', 'experiments.cauca.main', '--seed', '0', '--training-seed', '0', '--model', 'nonlinear', '--batch-size', '4096', '--lr', '5e-4', '--max-epochs', '100', '--k-flows', '12', '--dgp', 'graph-4-random-1', '--n-nonlinearities', '2', '--lr-scheduler', 'cosine', '--lr-min', '1e-7', '--wandb', '--wandb-project', 'cca-experiments-1']' returned non-zero exit status 1.",
+      "start_time": "2025-10-28T09:34:58.997813",
+      "end_time": "2025-10-28T09:34:59.129380",
+      "duration_seconds": 0.13156700134277344,
+      "duration_formatted": "0:00:00"
+    },
+    {
+      "run_number": 2,
+      "seed": 0,
+      "training_seed": 1,
+      "n_nonlinearities": 2,
+      "status": "failed",
+      "error": "Command '['python', '-m', 'experiments.cauca.main', '--seed', '0', '--training-seed', '1', '--model', 'nonlinear', '--batch-size', '4096', '--lr', '5e-4', '--max-epochs', '100', '--k-flows', '12', '--dgp', 'graph-4-random-1', '--n-nonlinearities', '2', '--lr-scheduler', 'cosine', '--lr-min', '1e-7', '--wandb', '--wandb-project', 'cca-experiments-1']' returned non-zero exit status 1.",
+      "start_time": "2025-10-28T09:34:59.132444",
+      "end_time": "2025-10-28T09:34:59.247010",
+      "duration_seconds": 0.11456632614135742,
+      "duration_formatted": "0:00:00"
+    },
+    {
+      "run_number": 3,
+      "seed": 0,
+      "training_seed": 2,
+      "n_nonlinearities": 2,
+      "status": "failed",
+      "error": "Command '['python', '-m', 'experiments.cauca.main', '--seed', '0', '--training-seed', '2', '--model', 'nonlinear', '--batch-size', '4096', '--lr', '5e-4', '--max-epochs', '100', '--k-flows', '12', '--dgp', 'graph-4-random-1', '--n-nonlinearities', '2', '--lr-scheduler', 'cosine', '--lr-min', '1e-7', '--wandb', '--wandb-project', 'cca-experiments-1']' returned non-zero exit status 1.",
+      "start_time": "2025-10-28T09:34:59.249940",
+      "end_time": "2025-10-28T09:34:59.370973",
+      "duration_seconds": 0.1210331916809082,
+      "duration_formatted": "0:00:00"
+    },
+    {
+      "run_number": 4,
+      "seed": 0,
+      "training_seed": 0,
+      "n_nonlinearities": 3,
+      "status": "failed",
+      "error": "Command '['python', '-m', 'experiments.cauca.main', '--seed', '0', '--training-seed', '0', '--model', 'nonlinear', '--batch-size', '4096', '--lr', '5e-4', '--max-epochs', '100', '--k-flows', '12', '--dgp', 'graph-4-random-1', '--n-nonlinearities', '3', '--lr-scheduler', 'cosine', '--lr-min', '1e-7', '--wandb', '--wandb-project', 'cca-experiments-1']' returned non-zero exit status 1.",
+      "start_time": "2025-10-28T09:34:59.374555",
+      "end_time": "2025-10-28T09:34:59.485075",
+      "duration_seconds": 0.1105198860168457,
+      "duration_formatted": "0:00:00"
+    },
+    {
+      "run_number": 5,
+      "seed": 0,
+      "training_seed": 1,
+      "n_nonlinearities": 3,
+      "status": "failed",
+      "error": "Command '['python', '-m', 'experiments.cauca.main', '--seed', '0', '--training-seed', '1', '--model', 'nonlinear', '--batch-size', '4096', '--lr', '5e-4', '--max-epochs', '100', '--k-flows', '12', '--dgp', 'graph-4-random-1', '--n-nonlinearities', '3', '--lr-scheduler', 'cosine', '--lr-min', '1e-7', '--wandb', '--wandb-project', 'cca-experiments-1']' returned non-zero exit status 1.",
+      "start_time": "2025-10-28T09:34:59.488452",
+      "end_time": "2025-10-28T09:34:59.603141",
+      "duration_seconds": 0.11468863487243652,
+      "duration_formatted": "0:00:00"
+    },
+    {
+      "run_number": 6,
+      "seed": 0,
+      "training_seed": 2,
+      "n_nonlinearities": 3,
+      "status": "failed",
+      "error": "Command '['python', '-m', 'experiments.cauca.main', '--seed', '0', '--training-seed', '2', '--model', 'nonlinear', '--batch-size', '4096', '--lr', '5e-4', '--max-epochs', '100', '--k-flows', '12', '--dgp', 'graph-4-random-1', '--n-nonlinearities', '3', '--lr-scheduler', 'cosine', '--lr-min', '1e-7', '--wandb', '--wandb-project', 'cca-experiments-1']' returned non-zero exit status 1.",
+      "start_time": "2025-10-28T09:34:59.606387",
+      "end_time": "2025-10-28T09:34:59.723779",
+      "duration_seconds": 0.11739206314086914,
+      "duration_formatted": "0:00:00"
+    },
+    {
+      "run_number": 7,
+      "seed": 0,
+      "training_seed": 0,
+      "n_nonlinearities": 5,
+      "status": "failed",
+      "error": "Command '['python', '-m', 'experiments.cauca.main', '--seed', '0', '--training-seed', '0', '--model', 'nonlinear', '--batch-size', '4096', '--lr', '5e-4', '--max-epochs', '100', '--k-flows', '12', '--dgp', 'graph-4-random-1', '--n-nonlinearities', '5', '--lr-scheduler', 'cosine', '--lr-min', '1e-7', '--wandb', '--wandb-project', 'cca-experiments-1']' returned non-zero exit status 1.",
+      "start_time": "2025-10-28T09:34:59.726843",
+      "end_time": "2025-10-28T09:34:59.836423",
+      "duration_seconds": 0.10958003997802734,
+      "duration_formatted": "0:00:00"
+    },
+    {
+      "run_number": 8,
+      "seed": 0,
+      "training_seed": 1,
+      "n_nonlinearities": 5,
+      "status": "failed",
+      "error": "Command '['python', '-m', 'experiments.cauca.main', '--seed', '0', '--training-seed', '1', '--model', 'nonlinear', '--batch-size', '4096', '--lr', '5e-4', '--max-epochs', '100', '--k-flows', '12', '--dgp', 'graph-4-random-1', '--n-nonlinearities', '5', '--lr-scheduler', 'cosine', '--lr-min', '1e-7', '--wandb', '--wandb-project', 'cca-experiments-1']' returned non-zero exit status 1.",
+      "start_time": "2025-10-28T09:34:59.840253",
+      "end_time": "2025-10-28T09:34:59.947846",
+      "duration_seconds": 0.10759282112121582,
+      "duration_formatted": "0:00:00"
+    },
+    {
+      "run_number": 9,
+      "seed": 0,
+      "training_seed": 2,
+      "n_nonlinearities": 5,
+      "status": "failed",
+      "error": "Command '['python', '-m', 'experiments.cauca.main', '--seed', '0', '--training-seed', '2', '--model', 'nonlinear', '--batch-size', '4096', '--lr', '5e-4', '--max-epochs', '100', '--k-flows', '12', '--dgp', 'graph-4-random-1', '--n-nonlinearities', '5', '--lr-scheduler', 'cosine', '--lr-min', '1e-7', '--wandb', '--wandb-project', 'cca-experiments-1']' returned non-zero exit status 1.",
+      "start_time": "2025-10-28T09:34:59.951128",
+      "end_time": "2025-10-28T09:35:00.058424",
+      "duration_seconds": 0.10729646682739258,
+      "duration_formatted": "0:00:00"
+    }
+  ]
+}
