@@ -120,7 +120,7 @@ def main():
         print(f"  Project: {WANDB_PROJECT}")
         print(f"  Tag: {EXPERIMENT_TAG}\n")
     except Exception as e:
-        print(f"⚠️  WandB authentication issue: {e}")
+        print(f"WandB authentication issue: {e}")
         print(f"   Run 'wandb login' before starting experiments\n")
         response = input("Continue anyway? (y/n): ")
         if response.lower() != 'y':

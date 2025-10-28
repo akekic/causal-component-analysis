@@ -1,0 +1,38 @@
+Traceback (most recent call last):
+  File "/qfs/people/dogb300/causal-component-analysis/.venv/lib/python3.11/site-packages/torch/__init__.py", line 168, in _load_global_deps
+    ctypes.CDLL(lib_path, mode=ctypes.RTLD_GLOBAL)
+  File "/people/dogb300/.local/share/uv/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/ctypes/__init__.py", line 376, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libcufft.so.10: cannot open shared object file: No such file or directory
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/qfs/people/dogb300/causal-component-analysis/.venv/lib/python3.11/site-packages/torch/__init__.py", line 228, in <module>
+    _load_global_deps()
+  File "/qfs/people/dogb300/causal-component-analysis/.venv/lib/python3.11/site-packages/torch/__init__.py", line 189, in _load_global_deps
+    _preload_cuda_deps(lib_folder, lib_name)
+  File "/qfs/people/dogb300/causal-component-analysis/.venv/lib/python3.11/site-packages/torch/__init__.py", line 154, in _preload_cuda_deps
+    raise ValueError(f"{lib_name} not found in the system path {sys.path}")
+ValueError: libcublas.so.*[0-9] not found in the system path ['', '/people/dogb300/.local/share/uv/python/cpython-3.11.14-linux-x86_64-gnu/lib/python311.zip', '/people/dogb300/.local/share/uv/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11', '/people/dogb300/.local/share/uv/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/lib-dynload', '/qfs/people/dogb300/causal-component-analysis/.venv/lib/python3.11/site-packages']
+Traceback (most recent call last):
+  File "/qfs/people/dogb300/causal-component-analysis/.venv/lib/python3.11/site-packages/torch/__init__.py", line 168, in _load_global_deps
+    ctypes.CDLL(lib_path, mode=ctypes.RTLD_GLOBAL)
+  File "/people/dogb300/.local/share/uv/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/ctypes/__init__.py", line 376, in __init__
+    self._handle = _dlopen(self._name, mode)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: libcufft.so.10: cannot open shared object file: No such file or directory
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/qfs/people/dogb300/causal-component-analysis/.venv/lib/python3.11/site-packages/torch/__init__.py", line 228, in <module>
+    _load_global_deps()
+  File "/qfs/people/dogb300/causal-component-analysis/.venv/lib/python3.11/site-packages/torch/__init__.py", line 189, in _load_global_deps
+    _preload_cuda_deps(lib_folder, lib_name)
+  File "/qfs/people/dogb300/causal-component-analysis/.venv/lib/python3.11/site-packages/torch/__init__.py", line 154, in _preload_cuda_deps
+    raise ValueError(f"{lib_name} not found in the system path {sys.path}")
+ValueError: libcublas.so.*[0-9] not found in the system path ['', '/people/dogb300/.local/share/uv/python/cpython-3.11.14-linux-x86_64-gnu/lib/python311.zip', '/people/dogb300/.local/share/uv/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11', '/people/dogb300/.local/share/uv/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/lib-dynload', '/qfs/people/dogb300/causal-component-analysis/.venv/lib/python3.11/site-packages']
