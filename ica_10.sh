@@ -21,6 +21,9 @@ echo "=========================================="
 # Navigate to project directory
 cd /qfs/projects/crispr_carb/Emily/causal-component-analysis
 
+
+# script to run the rest of the training seeds for ICA for a full comparison
+
 # Activate conda environment
 source ~/.bashrc
 conda activate venv
