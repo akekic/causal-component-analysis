@@ -49,6 +49,7 @@ def run_single_experiment(seed, training_seed, run_number, total_runs):
         "--n-nonlinearities", "3",
         "--lr-scheduler", "cosine",
         "--lr-min", "1e-7",
+        "--accelerator", "gpu",
         "--wandb"
     ]
     
