@@ -7,7 +7,7 @@
 #SBATCH --gres=gpu:1                         # 1 GPU per job
 #SBATCH --mem=32G                            # 32GB RAM
 #SBATCH --cpus-per-task=4                    # 4 CPUs
-#SBATCH --partition=a100                     # GPU partition (change if needed)
+#SBATCH --partition=dl_shared                     # GPU partition (change if needed)
 #SBATCH --account=crispr_carb                # Your account
 
 # Print job information
